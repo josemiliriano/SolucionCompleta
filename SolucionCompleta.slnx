@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ApiCompleta/ApiCompleta.csproj" />
+  <Project Path="Application/Application.csproj" />
+  <Project Path="Entidades/Domain.csproj" />
+  <Project Path="Infractructure/Infractructure.csproj" />
+</Solution>
